@@ -26,15 +26,16 @@ Counts below describe files currently present in this repository. They are not C
 
 | Metric | Count |
 |---|---:|
-| 🏆 Contest folders | 9 |
-| 💻 C source files | 43 |
+| 🏆 Contest folders | 17 |
+| 💻 C source files | 74 |
 
 ## 🗂️ Repository layout
 
 - **`Level 800/`** — practice problems around the 800 rating level.
+- **`Level 900/`** and **`Level 1000/`** — practice problems at those rating levels.
 - **`CodeForces DIv3/`** — solutions from Div. 3 rounds.
 - **`CodeForces Div4/`** — solutions from Div. 4 rounds.
-- **`CodeForces Div2/`** — Div. 2 and Educational rounds; currently contains Educational Codeforces Round 195.
+- **`CodeForces Div2/`** — Div. 2 and Educational rounds.
 
 Contest solutions are grouped into round folders. Files such as `ProbA.c` and `ProbB.c` correspond to problem letters. Folder capitalization follows the existing names in the repository.
 
