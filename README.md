@@ -3,7 +3,7 @@
 
 <p align="center">
   <b>Learning algorithms one problem at a time.</b><br>
-  A growing collection of standalone Codeforces solutions written in C.
+  A growing collection of standalone Codeforces solutions written in C and C++.
 </p>
 
 <p align="center">
@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Language-C-blue?style=for-the-badge&logo=c" alt="Language: C">
+  <img src="https://img.shields.io/badge/Languages-C%20%26%20C%2B%2B-blue?style=for-the-badge" alt="Languages: C and C++">
   <img src="https://img.shields.io/badge/Focus-Problem%20Solving-success?style=for-the-badge" alt="Focus: problem solving">
   <img src="https://img.shields.io/badge/Status-Continuously%20Learning-informational?style=for-the-badge" alt="Status: continuously learning">
 </p>
@@ -26,13 +26,14 @@ Counts below describe files currently present in this repository. They are not C
 
 | Metric | Count |
 |---|---:|
-| 🏆 Contest folders | 17 |
-| 💻 C source files | 74 |
+| 🏆 Contest folders | 22 |
+| 💻 C source files | 94 |
+| 💻 C++ source files | 11 |
 
 ## 🗂️ Repository layout
 
 - **`Level 800/`** — practice problems around the 800 rating level.
-- **`Level 900/`** and **`Level 1000/`** — practice problems at those rating levels.
+- **`Level 900/`**, **`Level 1000/`**, and **`Level 1100/`** — practice problems at those rating levels.
 - **`CodeForces DIv3/`** — solutions from Div. 3 rounds.
 - **`CodeForces Div4/`** — solutions from Div. 4 rounds.
 - **`CodeForces Div2/`** — Div. 2 and Educational rounds.
@@ -47,9 +48,9 @@ Contest solutions are grouped into round folders. Files such as `ProbA.c` and `P
 
 ## 🧰 Language and tools
 
-- **Language:** C
+- **Languages:** C and C++
 - **Problem platform:** Codeforces
-- **Compiler:** GCC or another C11-compatible compiler
+- **Compilers:** GCC for C and G++ for C++
 - **Version control:** Git and GitHub
 
 ## ▶️ Compile and run
@@ -62,6 +63,13 @@ gcc -std=c11 "CodeForces Div4/Codeforces Round 806 (Div. 4)/ProbA.c" -o solution
 ```
 
 The program reads input from standard input, as specified by its Codeforces problem. Replace the source path with the file you want to run. On Windows, use `solution.exe` as the output filename and run it with `solution.exe`.
+
+For a C++ solution, use G++:
+
+```sh
+g++ -std=c++17 "CodeForces Div2/Educational Codeforces Round 197/ProbA.cpp" -o solution
+./solution
+```
 
 ## 🔗 Find me online
 
