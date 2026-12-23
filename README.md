@@ -26,9 +26,9 @@ Counts below describe files currently present in this repository. They are not C
 
 | Metric | Count |
 |---|---:|
-| 🏆 Contest folders | 22 |
+| 🏆 Solution folders | 29 |
 | 💻 C source files | 94 |
-| 💻 C++ source files | 11 |
+| 💻 C++ source files | 22 |
 
 ## 🗂️ Repository layout
 
